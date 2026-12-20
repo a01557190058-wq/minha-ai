@@ -1,0 +1,12 @@
+**/node_modules
+**/.next
+**/__pycache__
+.venv
+.git
+api/data_local
+*.log
+web_out.txt
+web_err.txt
+api_out.txt
+api_err.txt
+.env

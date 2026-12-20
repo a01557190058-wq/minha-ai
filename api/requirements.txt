@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.12
+# Production RAG swaps (optional, import-guarded in code paths that use them):
+# qdrant-client>=1.10  sentence-transformers  # BGE-M3 / multilingual-e5-large

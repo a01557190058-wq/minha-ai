@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0F1B3D"/>
+  <rect x="60" y="60" width="1080" height="510" rx="36" fill="none" stroke="#D4A24C" stroke-width="3" opacity="0.7"/>
+  <g fill="none" stroke="#D4A24C" stroke-width="8" stroke-linejoin="round" transform="translate(520,120)">
+    <path d="M80 10 L156 46 L80 82 L4 46 Z"/>
+    <path d="M32 66 V104 C32 120 128 120 128 104 V66" stroke="#1AA6A6"/>
+    <path d="M152 46 V92" stroke-width="6"/>
+  </g>
+  <text x="600" y="360" text-anchor="middle" font-family="serif" font-size="92" font-weight="bold" fill="#FAF7F0">Minha AI</text>
+  <text x="600" y="440" text-anchor="middle" font-family="sans-serif" font-size="44" fill="#D4A24C">منحة AI — Verified scholarships, with sources</text>
+  <text x="600" y="505" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#FAF7F0" opacity="0.75">Arabic-first RAG assistant · Chevening · Fulbright · DAAD · Erasmus+</text>
+</svg>

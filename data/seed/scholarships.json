@@ -1,0 +1,993 @@
+{
+  "_notice": "PLACEHOLDER DATA — Verify every deadline, amount, and eligibility rule on the official source URL before any public launch or grant submission. last_verified is the seed date.",
+  "scholarships": [
+    {
+      "id": "chevening-uk",
+      "title_ar": "منحة تشفنينغ ـ المملكة المتحدة",
+      "title_en": "Chevening Scholarship — UK",
+      "provider": "Foreign, Commonwealth and Development Office (FCDO)",
+      "country": "المملكة المتحدة",
+      "country_en": "United Kingdom",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "General",
+        "Public Policy",
+        "Business",
+        "Engineering",
+        "Law"
+      ],
+      "deadline": "2027-11-03",
+      "funding_amount": "رسوم كاملة + راتب شهري + تذاكر (تقريبي)",
+      "funding_amount_en": "Full fees + stipend + flights (approx.)",
+      "gpa_min": 2.7,
+      "eligibility_ar": "قيادة وتأثير، خبرة عمل لا تقل عن سنتين، قبول ببرنامج ماجستير كامل الوقت في جامعة بريطانية، العودة للوطن عامين بعد الدراسة.",
+      "eligibility_en": "Leadership potential, 2+ years work experience, unconditional offer from a UK university, return home for 2 years after.",
+      "description_ar": "منحة ممولة بالكامل لدراسة الماجستير لمدة عام واحد في أي جامعة بريطانية لأصحاب القيادة والتأثير.",
+      "description_en": "Fully funded one-year master's in any UK university for emerging leaders.",
+      "source_url": "https://www.chevening.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "قيادة بريطانيا ماجستير ممولة بالكامل",
+      "tags_en": "leadership uk masters fully funded"
+    },
+    {
+      "id": "fulbright-us",
+      "title_ar": "منحة فولبرايت ـ الولايات المتحدة",
+      "title_en": "Fulbright Foreign Student Program — USA",
+      "provider": "U.S. Department of State",
+      "country": "الولايات المتحدة",
+      "country_en": "United States",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Research",
+        "Engineering",
+        "Humanities",
+        "Public Health"
+      ],
+      "deadline": "2027-02-15",
+      "funding_amount": "رسوم + راتب + تأشيرة وتذاكر (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + visa/flight support (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "تفوق أكاديمي، قيادة، إتقان الإنجليزية (TOEFL/IELTS)، خطة بحث/دراسة واضحة، التزام بالخدمة المجتمعية.",
+      "eligibility_en": "Academic excellence, leadership, English proficiency, clear study/research plan, community service commitment.",
+      "description_ar": "منحة تنافسية للدراسات العليا والبحث العلمي في جامعات أمريكية مرموقة.",
+      "description_en": "Competitive scholarship for graduate study and research at US universities.",
+      "source_url": "https://foreign.fulbrightonline.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "امريكا دراسات عليا بحث",
+      "tags_en": "usa graduate research"
+    },
+    {
+      "id": "daad-de",
+      "title_ar": "منحة الهيئة الألمانية للتبادل العلمي DAAD",
+      "title_en": "DAAD Scholarship — Germany",
+      "provider": "German Academic Exchange Service (DAAD)",
+      "country": "ألمانيا",
+      "country_en": "Germany",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Engineering",
+        "Science",
+        "Research",
+        "Development",
+        "General"
+      ],
+      "deadline": "2027-10-15",
+      "funding_amount": "راتب شهري + تأمين + سفر (تقريبي)",
+      "funding_amount_en": "Monthly stipend + insurance + travel (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "مؤهل أكاديمي مناسب، خبرة مهنية ذات صلة (غالبًا سنتان لبرامج التنمية)، إنجليزية أو ألمانية حسب البرنامج.",
+      "eligibility_en": "Relevant degree, often 2 years professional experience for development programmes, English or German per programme.",
+      "description_ar": "دعم شهري للدراسة والبحث في ألمانيا في برامج تنموية وعلمية متعددة.",
+      "description_en": "Monthly support to study/research in Germany across development and academic programmes.",
+      "source_url": "https://www.daad.de/en/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "المانيا بحث تطوير دكتوراه",
+      "tags_en": "germany research phd development"
+    },
+    {
+      "id": "erasmus-mundus",
+      "title_ar": "إيراسموس موندوس المشتركة ـ أوروبا",
+      "title_en": "Erasmus Mundus Joint Masters — Europe",
+      "provider": "European Commission",
+      "country": "الاتحاد الأوروبي",
+      "country_en": "European Union",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Science",
+        "Public Policy",
+        "Data"
+      ],
+      "deadline": "2027-01-15",
+      "funding_amount": "رسوم + 1400 يورو شهريًا (تقريبي)",
+      "funding_amount_en": "Tuition + ~€1,400/month (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "شهادة بكالوريوس، التقديم لبرنامجين على الأكثر من كتالوج إيراسموس موندوس، إنجليزية جيدة.",
+      "eligibility_en": "Bachelor's degree, apply to up to 3 joint programmes, good English.",
+      "description_ar": "ماجستير مشترك في دول أوروبية متعددة مع تنقل بين الجامعات الشريكة.",
+      "description_en": "Joint master's across several European countries with mobility between partner universities.",
+      "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "اوروبا ماجستير مشترك",
+      "tags_en": "europe joint masters erasmus"
+    },
+    {
+      "id": "gates-cambridge",
+      "title_ar": "منحة غيتس كامبريدج ـ بريطانيا",
+      "title_en": "Gates Cambridge — UK",
+      "provider": "Bill & Melinda Gates Foundation",
+      "country": "المملكة المتحدة",
+      "country_en": "United Kingdom",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Research",
+        "Science",
+        "Public Health",
+        "General"
+      ],
+      "deadline": "2027-12-03",
+      "funding_amount": "رسوم كاملة + راتب (تقريبي)",
+      "funding_amount_en": "Full tuition + stipend (approx.)",
+      "gpa_min": 3.3,
+      "eligibility_ar": "تفوق استثنائي (>first class غالبًا)، أثر اجتماعي، قيادة، ارتباط بجامعة كامبريدج.",
+      "eligibility_en": "Exceptional academic record, social impact, leadership, fit with Cambridge.",
+      "description_ar": "منحة престиة للدراسات العليا في جامعة كامبريدج للباحثين ذوي الأثر الاجتماعي.",
+      "description_en": "Prestigious graduate scholarship at Cambridge for impact-driven researchers.",
+      "source_url": "https://www.gatescambridge.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "كامبريدج دكتوراه بحث",
+      "tags_en": "cambridge phd research"
+    },
+    {
+      "id": "turkiye-burslari",
+      "title_ar": "المنحة التركية Türkiye Burslari",
+      "title_en": "Türkiye Burslari — Turkey",
+      "provider": "YTB — Republic of Türkiye",
+      "country": "تركيا",
+      "country_en": "Türkiye",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Medicine",
+        "Humanities",
+        "Science"
+      ],
+      "deadline": "2027-02-20",
+      "funding_amount": "رسوم + راتب + سكن وتذاكر (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + housing/flights (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "تفوق أكاديمي (حد أدنى تقريبي 70% للبكالوريوس)، حد عمري حسب الدرجة، لا يشترط إتقان التركية عند التقديم.",
+      "eligibility_en": "Strong grades (approx. 70%+ for Bachelor), age limits per degree, Turkish not required to apply.",
+      "description_ar": "منحة حكومية تركية شاملة لجميع المراحل الدراسية.",
+      "description_en": "Comprehensive Turkish government scholarship for all degree levels.",
+      "source_url": "https://www.turkiyeburslari.gov.tr/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "تركيا بكالوريوس ماجستير دكتوراه",
+      "tags_en": "turkey bachelor masters phd"
+    },
+    {
+      "id": "eiffel-france",
+      "title_ar": "منحة إيفل للتميز ـ فرنسا",
+      "title_en": "Eiffel Excellence Scholarship — France",
+      "provider": "Campus France / French Ministry",
+      "country": "فرنسا",
+      "country_en": "France",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Engineering",
+        "Law",
+        "Economics",
+        "Science"
+      ],
+      "deadline": "2027-01-10",
+      "funding_amount": "راتب شهري 1181–1815€ تقريبًا (بدون رسوم غالبًا)",
+      "funding_amount_en": "Monthly allowance approx. €1,181–1,815 (usually excl. tuition)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "ترشيح من جامعة فرنسية، حد عمري (≤30 للماجستير، ≤35 للدكتوراه تقريبًا)، تفوق أكاديمي.",
+      "eligibility_en": "Nominated by a French institution, age caps (~30 MSc / 35 PhD), academic excellence.",
+      "description_ar": "بدل شهري لطلاب المتميزين في فرنسا في مجالات استراتيجية.",
+      "description_en": "Monthly allowance for top international students in strategic fields in France.",
+      "source_url": "https://www.campusfrance.org/en/the-eiffel-excellence-scholarship-program",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "فرنسا تميز ماجستير دكتوراه",
+      "tags_en": "france excellence masters phd"
+    },
+    {
+      "id": "mext-japan",
+      "title_ar": "منحة الحكومة اليابانية MEXT",
+      "title_en": "MEXT Scholarship — Japan",
+      "provider": "Government of Japan (MEXT)",
+      "country": "اليابان",
+      "country_en": "Japan",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Science",
+        "Medicine"
+      ],
+      "deadline": "2027-05-30",
+      "funding_amount": "رسوم + راتب + تذاكر (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + flights (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "تفوق أكاديمي، حد عمري حسب المسار، اختبارات سفارة/جامعة، بحث مبدئي للماجستير والدكتوراه.",
+      "eligibility_en": "Strong grades, age limits, embassy/university exams, preliminary research for MSc/PhD.",
+      "description_ar": "منحة كاملة لليابان لجميع المراحل عبر السفارات أو الجامعات.",
+      "description_en": "Full Japanese government scholarship via embassies or universities.",
+      "source_url": "https://www.studyinjapan.go.jp/en/planning/scholarship/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "اليابان حكومة كاملة",
+      "tags_en": "japan fully funded"
+    },
+    {
+      "id": "australia-awards",
+      "title_ar": "جوائز أستراليا ـ Australia Awards",
+      "title_en": "Australia Awards Scholarship",
+      "provider": "Australian Government (DFAT)",
+      "country": "أستراليا",
+      "country_en": "Australia",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Development",
+        "Public Policy",
+        "General",
+        "Health"
+      ],
+      "deadline": "2027-04-30",
+      "funding_amount": "رسوم + راتب + تأشيرة (تقريبي)",
+      "funding_amount_en": "Tuition + living allowance + visa (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "من دولة شريكة، خبرة مهنية، التزام بالعودة والتنمية، إنجليزية.",
+      "eligibility_en": "From a partner country, work experience, return/development commitment, English.",
+      "description_ar": "منحة تنموية للدراسات العليا في أستراليا لقيادات الدول الشريكة.",
+      "description_en": "Development scholarship for postgraduate study in Australia.",
+      "source_url": "https://www.dfat.gov.au/people-to-people/australia-awards",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "استراليا تنمية قيادة",
+      "tags_en": "australia development leadership"
+    },
+    {
+      "id": "vanier-canada",
+      "title_ar": "منحة فانيير للدكتوراه ـ كندا",
+      "title_en": "Vanier Canada Graduate Scholarship — PhD",
+      "provider": "Government of Canada",
+      "country": "كندا",
+      "country_en": "Canada",
+      "level": [
+        "PhD"
+      ],
+      "field": [
+        "Research",
+        "Health",
+        "Engineering",
+        "Science",
+        "Humanities"
+      ],
+      "deadline": "2027-11-04",
+      "funding_amount": "50,000$ كندي سنويًا (تقريبي)",
+      "funding_amount_en": "CAD 50,000/year (approx.)",
+      "gpa_min": 3.3,
+      "eligibility_ar": "أول سنتين من الدكتوراه، تميز أكاديمي وبحثي وقيادة، ترشيح جامعة كندية.",
+      "eligibility_en": "First 2 years of PhD, academic/research excellence & leadership, nominated by Canadian university.",
+      "description_ar": "منحة دكتوراه مرموقة في كندا للباحثين المتميزين عالميًا.",
+      "description_en": "Prestigious PhD scholarship in Canada for world-class researchers.",
+      "source_url": "https://vanier.gc.ca/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "كندا دكتوراه بحث",
+      "tags_en": "canada phd research"
+    },
+    {
+      "id": "rhodes-oxford",
+      "title_ar": "منحة رودز ـ أكسفورد",
+      "title_en": "Rhodes Scholarship — Oxford",
+      "provider": "Rhodes Trust",
+      "country": "المملكة المتحدة",
+      "country_en": "United Kingdom",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Science",
+        "Law",
+        "Humanities"
+      ],
+      "deadline": "2027-10-02",
+      "funding_amount": "رسوم + راتب سنوي (تقريبي)",
+      "funding_amount_en": "Tuition + annual stipend (approx.)",
+      "gpa_min": 3.5,
+      "eligibility_ar": "تفوق استثنائي، قيادة، طاقة، دعم مجتمعي؛ تختلف الأهلية حسب بلد الترشح.",
+      "eligibility_en": "Exceptional intellect, leadership, energy, service; eligibility varies by constituency.",
+      "description_ar": "أقدم وأعرق منحة دراسات عليا في جامعة أكسفورد.",
+      "description_en": "The oldest international scholarship at Oxford University.",
+      "source_url": "https://www.rhodeshouse.ox.ac.uk/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "اكسفورد قيادة تفوق",
+      "tags_en": "oxford leadership"
+    },
+    {
+      "id": "stipendium-hungaricum",
+      "title_ar": "ستيبنديوم هنغاريكوم ـ المجر",
+      "title_en": "Stipendium Hungaricum — Hungary",
+      "provider": "Tempus Public Foundation",
+      "country": "المجر",
+      "country_en": "Hungary",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Medicine",
+        "Science"
+      ],
+      "deadline": "2027-01-15",
+      "funding_amount": "رسوم + سكن + راتب (تقريبي)",
+      "funding_amount_en": "Tuition + housing + stipend (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "ترشيح دولة الشريك المرسلة، تفوق أكاديمي، قبول جامعة هنغارية؛ الإنجليزية حسب البرنامج.",
+      "eligibility_en": "Sending-country nomination, strong grades, Hungarian university admission; English per programme.",
+      "description_ar": "منحة حكومية مجرية كاملة لجميع المراحل.",
+      "description_en": "Full Hungarian government scholarship for all levels.",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "المجر كاملة بكالوريوس",
+      "tags_en": "hungary fully funded"
+    },
+    {
+      "id": "china-csc",
+      "title_ar": "منحة الحكومة الصينية CSC",
+      "title_en": "Chinese Government Scholarship (CSC)",
+      "provider": "China Scholarship Council",
+      "country": "الصين",
+      "country_en": "China",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Medicine",
+        "Science"
+      ],
+      "deadline": "2027-02-15",
+      "funding_amount": "رسوم + راتب + سكن (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + housing (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "قبول/ترشيح جامعة صينية، تفوق أكاديمي، حد عمري حسب الدرجة، صينية أو إنجليزية حسب البرنامج.",
+      "eligibility_en": "Chinese university nomination/admission, strong grades, age limits, Chinese/English per programme.",
+      "description_ar": "منحة صينية شاملة عبر السفارات والجامعات الصينية.",
+      "description_en": "Comprehensive Chinese scholarship via embassies and universities.",
+      "source_url": "https://www.campuschina.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "الصين بكالوريوس طبيب",
+      "tags_en": "china csc"
+    },
+    {
+      "id": "korea-gks",
+      "title_ar": "منحة الحكومة الكورية GKS",
+      "title_en": "Global Korea Scholarship (GKS)",
+      "provider": "NIIED — Republic of Korea",
+      "country": "كوريا الجنوبية",
+      "country_en": "South Korea",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Science",
+        "Culture"
+      ],
+      "deadline": "2027-03-31",
+      "funding_amount": "رسوم + راتب + تذاكر (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + airfare (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "معدل ≥80% تقريبًا أو تقدير جيد جدًا، حد عمري (<25 بكالوريوس، <40 دراسات عليا تقريبًا).",
+      "eligibility_en": "Grades ~80%+ or strong GPA, age limits (~<25 BSc, <40 graduate).",
+      "description_ar": "منحة كورية كاملة مع سنة لغة كورية لغير الناطقين بها.",
+      "description_en": "Full Korean scholarship with a Korean-language year for non-speakers.",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "كوريا لغة كورية كاملة",
+      "tags_en": "korea gks language"
+    },
+    {
+      "id": "swedish-institute",
+      "title_ar": "منحة المعهد السويدي ـ السويد",
+      "title_en": "Swedish Institute Scholarship",
+      "provider": "Swedish Institute",
+      "country": "السويد",
+      "country_en": "Sweden",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "Sustainability",
+        "Innovation",
+        "Development",
+        "General"
+      ],
+      "deadline": "2027-02-26",
+      "funding_amount": "رسوم + راتب شهري (تقريبي)",
+      "funding_amount_en": "Tuition + monthly stipend (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "خبرة قيادية/عمل، قبول جامعة سويدية، دول مؤهلة محددة، التزام بالاستدامة.",
+      "eligibility_en": "Leadership/work experience, Swedish admission, eligible countries, sustainability focus.",
+      "description_ar": "منحة ماجستير للقيادات المهتمة بالاستدامة والابتكار.",
+      "description_en": "Master's scholarship for leaders in sustainability and innovation.",
+      "source_url": "https://si.se/en/apply/scholarships/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "السويد استدامة ماجستير",
+      "tags_en": "sweden sustainability masters"
+    },
+    {
+      "id": "egypt-missions",
+      "title_ar": "بعثات الحكومة المصرية للدراسات العليا",
+      "title_en": "Egyptian Government Missions — Graduate Study",
+      "provider": "وزارة التعليم العالي والبحث العلمي ـ مصر",
+      "country": "دول متعددة",
+      "country_en": "Various",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Research",
+        "Engineering",
+        "Medicine",
+        "Science",
+        "General"
+      ],
+      "deadline": "2027-06-30",
+      "funding_amount": "تمويل بعثة حسب الدولة والاتفاق (تقريبي)",
+      "funding_amount_en": "Mission funding per country/agreement (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "مصري الجنسية، تقدير جيد جدًا على الأقل غالبًا، قبول جامعة ضمن قوائم البعثات، ألا يكون موظفًا حكوميًا إلا بشروط.",
+      "eligibility_en": "Egyptian nationality, usually at least 'very good' grade, admission at an approved university, employment conditions apply.",
+      "description_ar": "بعثات ممولة من الدولة المصرية للدراسات العليا بالخارج في تخصصات نادرة وأولويات قومية.",
+      "description_en": "State-funded missions for graduate study abroad in priority fields.",
+      "source_url": "https://www.mohe-courses.com/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "مصر بعثات حكومية دراسات عليا",
+      "tags_en": "egypt government missions phd"
+    },
+    {
+      "id": "kaust-fellowship",
+      "title_ar": "زمالة جامعة الملك عبدالله KAUST",
+      "title_en": "KAUST Fellowship — Saudi Arabia",
+      "provider": "King Abdullah University of Science and Technology",
+      "country": "السعودية",
+      "country_en": "Saudi Arabia",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Science",
+        "Engineering",
+        "Data",
+        "Environment"
+      ],
+      "deadline": "2027-01-31",
+      "funding_amount": "رسوم + راتب + سكن (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + housing (approx.)",
+      "gpa_min": 3.2,
+      "eligibility_ar": "تفوق أكاديمي، بحث علمي قوي، إنجليزية (TOEFL/IELTS)، رسالتا توصية.",
+      "eligibility_en": "Strong academics & research, English proficiency, two recommendation letters.",
+      "description_ar": "زمالة كاملة للماجستير والدكتوراه في جامعة أبحاث عالمية بالسعودية.",
+      "description_en": "Fully funded MS/PhD fellowship at a world-class research university in Saudi Arabia.",
+      "source_url": "https://admissions.kaust.edu.sa/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "السعودية دكتوراه بحث علم",
+      "tags_en": "saudi kaust research"
+    },
+    {
+      "id": "mbzuai",
+      "title_ar": "منح جامعة محمد بن زايد للذكاء الاصطناعي",
+      "title_en": "MBZUAI Scholarship — UAE AI",
+      "provider": "Mohamed bin Zayed University of AI",
+      "country": "الإمارات",
+      "country_en": "UAE",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Data",
+        "Computer Science"
+      ],
+      "deadline": "2027-03-01",
+      "funding_amount": "رسوم + راتب (تقريبي)",
+      "funding_amount_en": "Tuition + stipend (approx.)",
+      "gpa_min": 3.2,
+      "eligibility_ar": "خلفية رياضية/حاسوبية قوية، بحث في الذكاء الاصطناعي، إنجليزية.",
+      "eligibility_en": "Strong maths/CS background, AI research interest, English.",
+      "description_ar": "زمالات ذكاء اصطناعي مخصصة في الإمارات للماجستير والدكتوراه.",
+      "description_en": "Dedicated AI fellowships in the UAE for MSc/PhD.",
+      "source_url": "https://mbzuai.ac.ae/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "ذكاء اصطناعي الامارات بيانات",
+      "tags_en": "ai uae data science"
+    },
+    {
+      "id": "hbku-qatar",
+      "title_ar": "منح جامعة حمد بن خليفة ـ قطر",
+      "title_en": "HBKU Scholarships — Qatar",
+      "provider": "Hamad Bin Khalifa University",
+      "country": "قطر",
+      "country_en": "Qatar",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Research",
+        "Engineering",
+        "Public Policy",
+        "Health",
+        "General"
+      ],
+      "deadline": "2027-02-01",
+      "funding_amount": "رسوم + راتب (تقريبي)",
+      "funding_amount_en": "Tuition + stipend (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "تفوق أكاديمي، بحث أو سياسات، إنجليزية، قبول كلية داخل الجامعة.",
+      "eligibility_en": "Strong academics, research/policy focus, English, college admission.",
+      "description_ar": "منح دراسات عليا في جامعات مؤسسة قطر البحثية.",
+      "description_en": "Graduate scholarships within Qatar Foundation universities.",
+      "source_url": "https://www.hbku.edu.qa/en/admissions",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "قطر ماجستير دكتوراه",
+      "tags_en": "qatar graduate"
+    },
+    {
+      "id": "commonwealth-uk",
+      "title_ar": "منحة الكومنولث ـ بريطانيا",
+      "title_en": "Commonwealth Scholarship — UK",
+      "provider": "Commonwealth Scholarship Commission",
+      "country": "المملكة المتحدة",
+      "country_en": "United Kingdom",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Development",
+        "General",
+        "Health",
+        "Science"
+      ],
+      "deadline": "2027-10-14",
+      "funding_amount": "رسوم + راتب كامل (تقريبي)",
+      "funding_amount_en": "Full tuition + stipend (approx.)",
+      "gpa_min": 2.7,
+      "eligibility_ar": "مواطن دولة كومنولث مؤهلة، درجة أولى/قوية، أثر تنموي واضح.",
+      "eligibility_en": "Citizen of eligible Commonwealth country, strong first degree, development impact.",
+      "description_ar": "منحة كومنولث كاملة للدراسات العليا في بريطانيا.",
+      "description_en": "Full Commonwealth scholarship for graduate study in the UK.",
+      "source_url": "https://cscuk.fcdo.gov.uk/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "كومنولث بريطانيا تنمية",
+      "tags_en": "commonwealth uk development"
+    },
+    {
+      "id": "knight-hennessy",
+      "title_ar": "زمالة نايت-هينيسي ـ ستانفورد",
+      "title_en": "Knight-Hennessy Scholars — Stanford",
+      "provider": "Stanford University",
+      "country": "الولايات المتحدة",
+      "country_en": "United States",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Research",
+        "Engineering",
+        "Business"
+      ],
+      "deadline": "2027-10-08",
+      "funding_amount": "رسوم + راتب كامل (تقريبي)",
+      "funding_amount_en": "Full tuition + stipend (approx.)",
+      "gpa_min": 3.3,
+      "eligibility_ar": "قبول برنامج دراسات عليا في ستانفورد + قيادة وخدمة واستقلالية فكرية.",
+      "eligibility_en": "Admission to a Stanford graduate programme plus leadership, service, independence.",
+      "description_ar": "زمالة متعددة التخصصات في ستانفورد تجمع القيادات العالمية.",
+      "description_en": "Multidisciplinary fellowship at Stanford uniting global leaders.",
+      "source_url": "https://knight-hennessy.stanford.edu/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "ستانفورد قيادة امريكا",
+      "tags_en": "stanford leadership usa"
+    },
+    {
+      "id": "lester-pearson",
+      "title_ar": "منحة ليستر بيرسون ـ تورونتو",
+      "title_en": "Lester B. Pearson Scholarship — Toronto",
+      "provider": "University of Toronto",
+      "country": "كندا",
+      "country_en": "Canada",
+      "level": [
+        "BSc"
+      ],
+      "field": [
+        "General"
+      ],
+      "deadline": "2027-11-07",
+      "funding_amount": "رسوم + كتب + سكن (تقريبي)",
+      "funding_amount_en": "Tuition + books + residence (approx.)",
+      "gpa_min": 3.5,
+      "eligibility_ar": "طالب دولي يبدأ البكالوريوس، تفوق + أثر مجتمعي، ترشيح مدرسة.",
+      "eligibility_en": "Incoming international undergraduate, excellence + community impact, school nomination.",
+      "description_ar": "منحة بكالوريوس كاملة في جامعة تورونتو.",
+      "description_en": "Full undergraduate scholarship at University of Toronto.",
+      "source_url": "https://future.utoronto.ca/pearson/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "كندا بكالوريوس تورونتو",
+      "tags_en": "canada bachelor toronto"
+    },
+    {
+      "id": "nz-mfat",
+      "title_ar": "منحة مانا كي راكي ـ نيوزيلندا",
+      "title_en": "Manaaki New Zealand Scholarship",
+      "provider": "MFAT — New Zealand Government",
+      "country": "نيوزيلندا",
+      "country_en": "New Zealand",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Development",
+        "General",
+        "Climate",
+        "Health"
+      ],
+      "deadline": "2027-03-31",
+      "funding_amount": "رسوم + راتب + تأشيرة (تقريبي)",
+      "funding_amount_en": "Tuition + living allowance + visa (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "دولة شريكة، حد عمري 18–39، التزام بالعودة والتنمية.",
+      "eligibility_en": "Partner country, age 18–39, return/development commitment.",
+      "description_ar": "منحة نيوزيلندية تنموية لجميع المراحل.",
+      "description_en": "New Zealand development scholarship for all levels.",
+      "source_url": "https://www.nzscholarships.govt.nz/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "نيوزيلندا تنمية مناخ",
+      "tags_en": "new zealand development"
+    },
+    {
+      "id": "italy-maeci",
+      "title_ar": "منحة الحكومة الإيطالية MAECI",
+      "title_en": "Italian Government Scholarship (MAECI)",
+      "provider": "Ministry of Foreign Affairs Italy",
+      "country": "إيطاليا",
+      "country_en": "Italy",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Science",
+        "Arts",
+        "Italian Studies"
+      ],
+      "deadline": "2027-06-09",
+      "funding_amount": "راتب شهري + إعفاء رسوم جزئي (تقريبي)",
+      "funding_amount_en": "Monthly stipend + partial tuition waiver (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "دولة مؤهلة، قبول جامعة إيطالية، حد عمري حسب المستوى، إيطالية أو إنجليزية حسب البرنامج.",
+      "eligibility_en": "Eligible country, Italian university admission, age limits, Italian/English per programme.",
+      "description_ar": "منح حكومية إيطالية للدراسات العليا والبحث.",
+      "description_en": "Italian government grants for postgraduate study and research.",
+      "source_url": "https://studyinitaly.esteri.it/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "ايطاليا ماجستير بحث",
+      "tags_en": "italy masters research"
+    },
+    {
+      "id": "poland-nawa",
+      "title_ar": "منحة باناخ ـ بولندا NAWA",
+      "title_en": "Banach Scholarship — Poland",
+      "provider": "Polish National Agency (NAWA)",
+      "country": "بولندا",
+      "country_en": "Poland",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "Engineering",
+        "Science",
+        "IT",
+        "Development"
+      ],
+      "deadline": "2027-03-31",
+      "funding_amount": "رسوم + راتب شهري (تقريبي)",
+      "funding_amount_en": "Tuition + monthly stipend (approx.)",
+      "gpa_min": 2.8,
+      "eligibility_ar": "دول نامية مؤهلة (منها مصر غالبًا)، قبول جامعة بولندية، إنجليزية/بولندية.",
+      "eligibility_en": "Eligible developing countries (often incl. Egypt), Polish admission, English/Polish.",
+      "description_ar": "منحة ماجستير بولندية في التخصصات التقنية والتنمية.",
+      "description_en": "Polish master's scholarship in technical/development fields.",
+      "source_url": "https://nawa.gov.pl/en/scholarships/scholarships-for-foreigners",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "بولندا ماجستير هندسة",
+      "tags_en": "poland masters engineering"
+    },
+    {
+      "id": "eit-digital",
+      "title_ar": "مدرسة EIT الرقمية للماجستير",
+      "title_en": "EIT Digital Master School",
+      "provider": "EIT Digital",
+      "country": "الاتحاد الأوروبي",
+      "country_en": "European Union",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "Data",
+        "Computer Science",
+        "Engineering"
+      ],
+      "deadline": "2027-02-04",
+      "funding_amount": "خصم رسوم + بدل تنقل (تقريبي)",
+      "funding_amount_en": "Tuition discount + mobility allowance (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "بكالوريوس ذو صلة، برنامج مزدوج في دولتين أوروبيتين، إنجليزية قوية.",
+      "eligibility_en": "Related bachelor, double-degree in two European countries, strong English.",
+      "description_ar": "ماجستير رقمي أوروبي مزدوج الشهادة مع ريادة أعمال.",
+      "description_en": "European double-degree digital master's with entrepreneurship.",
+      "source_url": "https://masterschool.eitdigital.eu/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "رقمي اوروبا بيانات ذكاء",
+      "tags_en": "europe digital data ai"
+    },
+    {
+      "id": "schwarzman",
+      "title_ar": "زمالة شفارتسمان ـ الصين",
+      "title_en": "Schwarzman Scholars — China",
+      "provider": "Tsinghua University",
+      "country": "الصين",
+      "country_en": "China",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "Public Policy",
+        "Leadership",
+        "General"
+      ],
+      "deadline": "2027-09-10",
+      "funding_amount": "رسوم + راتب + سكن (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + housing (approx.)",
+      "gpa_min": 3.3,
+      "eligibility_ar": "قيادة، بكالوريوس وإنجليزية، خبرة (22–28 عامًا غالبًا)، التزام عالمي.",
+      "eligibility_en": "Leadership, bachelor's + English, experience, typically ages 18–28.",
+      "description_ar": "ماجستير قيادة عام واحد في جامعة تسينغهوا بالصين.",
+      "description_en": "One-year leadership master's at Tsinghua University, China.",
+      "source_url": "https://www.schwarzmanscholars.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "الصين قيادة ماجستير",
+      "tags_en": "china leadership masters"
+    },
+    {
+      "id": "yenching",
+      "title_ar": "أكاديمية ينتشينغ ـ بكين",
+      "title_en": "Yenching Academy — Peking",
+      "provider": "Peking University",
+      "country": "الصين",
+      "country_en": "China",
+      "level": [
+        "MSc"
+      ],
+      "field": [
+        "Humanities",
+        "Public Policy",
+        "General"
+      ],
+      "deadline": "2027-12-01",
+      "funding_amount": "رسوم + راتب + سكن (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + housing (approx.)",
+      "gpa_min": 3.3,
+      "eligibility_ar": "بكالوريوس وحد عمري ≤30 تقريبًا، إنجليزية، اهتمام بالصين والشؤون العالمية.",
+      "eligibility_en": "Bachelor, ~≤30 years, English, interest in China/global affairs.",
+      "description_ar": "منحة ماجستير في الدراسات الصينية والعالمية بجامعة بكين.",
+      "description_en": "Master's scholarship in China/global studies at Peking University.",
+      "source_url": "https://yenching.org/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "الصين بكين ماجستير",
+      "tags_en": "china peking masters"
+    },
+    {
+      "id": "romania-gov",
+      "title_ar": "منحة الحكومة الرومانية",
+      "title_en": "Romanian Government Scholarship",
+      "provider": "Ministry of Foreign Affairs Romania",
+      "country": "رومانيا",
+      "country_en": "Romania",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General"
+      ],
+      "deadline": "2027-03-15",
+      "funding_amount": "رسوم + سكن + راتب (تقريبي)",
+      "funding_amount_en": "Tuition + accommodation + stipend (approx.)",
+      "gpa_min": 2.7,
+      "eligibility_ar": "غير روماني الجنسية، تفوق أكاديمي، قبول حسب التخصص؛ سنة تحضيرية أحيانًا.",
+      "eligibility_en": "Non-Romanian citizens, strong grades, per-field admission; preparatory year sometimes.",
+      "description_ar": "منحة رومانية حكومية لجميع المراحل.",
+      "description_en": "Romanian state scholarship for all levels.",
+      "source_url": "https://studyinromania.gov.ro/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "رومانيا حكومية كاملة",
+      "tags_en": "romania government"
+    },
+    {
+      "id": "spain-aecid",
+      "title_ar": "منح إسبانيا MAEC-AECID",
+      "title_en": "MAEC-AECID Scholarship — Spain",
+      "provider": "AECID — Spain",
+      "country": "إسبانيا",
+      "country_en": "Spain",
+      "level": [
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Development",
+        "General",
+        "Research"
+      ],
+      "deadline": "2027-02-28",
+      "funding_amount": "منحة/راتب حسب البرنامج (تقريبي)",
+      "funding_amount_en": "Grant/stipend per programme (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "دولة مؤهلة، قبول برنامج إسباني، إسبانية/إنجليزية حسب البرنامج، خبرة تنموية غالبًا.",
+      "eligibility_en": "Eligible country, Spanish admission, Spanish/English per programme, development experience often.",
+      "description_ar": "منح إسبانية للدراسات العليا والبحث التنموي.",
+      "description_en": "Spanish grants for postgraduate and development research.",
+      "source_url": "https://www.aecid.es/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "اسبانيا ماجستير بحث",
+      "tags_en": "spain research masters"
+    },
+    {
+      "id": "saudi-kasp",
+      "title_ar": "برنامج خادم الحرمين للابتعاث ـ السعودية",
+      "title_en": "Saudi Scholarship Program (KASP) — Study Abroad",
+      "provider": "وزارة التعليم ـ السعودية",
+      "country": "دول متعددة",
+      "country_en": "Various",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "General",
+        "Engineering",
+        "Medicine",
+        "Science"
+      ],
+      "deadline": "2027-04-15",
+      "funding_amount": "رسوم + راتب + مرافق (تقريبي)",
+      "funding_amount_en": "Tuition + stipend + dependents (approx.)",
+      "gpa_min": 3.0,
+      "eligibility_ar": "سعودي الجنسية غالبًا، تفوق، قبول جامعة معتمدة، ضوابط مسار الابتعاث والوظيفة.",
+      "eligibility_en": "Usually Saudi nationals, excellence, approved-university admission, programme conditions.",
+      "description_ar": "برنامج ابتعاث سعودي ضخم للدراسة في أفضل جامعات العالم.",
+      "description_en": "Large Saudi programme to study at top universities worldwide.",
+      "source_url": "https://www.sacm.edu.sa/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "السعودية ابتعاث بكالوريوس",
+      "tags_en": "saudi study abroad"
+    },
+    {
+      "id": "khalifa-uae",
+      "title_ar": "منحة جامعة خليفة ـ الإمارات",
+      "title_en": "Khalifa University Scholarship — UAE",
+      "provider": "Khalifa University",
+      "country": "الإمارات",
+      "country_en": "UAE",
+      "level": [
+        "BSc",
+        "MSc",
+        "PhD"
+      ],
+      "field": [
+        "Engineering",
+        "Science",
+        "Medicine",
+        "General"
+      ],
+      "deadline": "2027-03-15",
+      "funding_amount": "رسوم + راتب/سكن حسب الفئة (تقريبي)",
+      "funding_amount_en": "Tuition + stipend/housing by category (approx.)",
+      "gpa_min": 3.2,
+      "eligibility_ar": "تفوق أكاديمي، إنجليزية، بحث أو قبول كلية؛ فئات دعم مختلفة للمواطنين والمقيمين والوافدين.",
+      "eligibility_en": "Academic excellence, English, research/college admission; tiers for citizens/residents/internationals.",
+      "description_ar": "منح جامعية وبحثية في جامعة خليفة بالإمارات.",
+      "description_en": "University and research scholarships at Khalifa University, UAE.",
+      "source_url": "https://www.ku.ac.ae/",
+      "last_verified": "2026-12-20",
+      "placeholder": true,
+      "tags_ar": "الامارات خليفة هندسة",
+      "tags_en": "uae khalifa engineering"
+    }
+  ]
+}

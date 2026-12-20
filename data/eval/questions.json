@@ -1,0 +1,467 @@
+[
+  {
+    "id": "q01",
+    "question_ar": "إيه المنح اللي أقدر أقدم فيها بمعدل 3.5 في الهندسة للماجستير برا مصر؟",
+    "expected_ids": [
+      "daad-de",
+      "erasmus-mundus",
+      "poland-nawa"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q02",
+    "question_ar": "عاوز منحة كاملة للدكتوراه في ألمانيا في تخصص الطاقة",
+    "expected_ids": [
+      "daad-de"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q03",
+    "question_ar": "هل تشفنينغ ممولة بالكامل؟ وآخر ميعاد للتقديم إمتى؟",
+    "expected_ids": [
+      "chevening-uk"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q04",
+    "question_ar": "ما هي شروط منحة الحكومة التركية للبكالوريوس؟",
+    "expected_ids": [
+      "turkiye-burslari"
+    ],
+    "filters": {
+      "level": "BSc"
+    }
+  },
+  {
+    "id": "q05",
+    "question_ar": "أدور على منح ماجستير في بريطانيا لخريجي الهندسة",
+    "expected_ids": [
+      "chevening-uk",
+      "commonwealth-uk"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q06",
+    "question_ar": "منح كاملة لليابان للماجستير والدكتوراه؟",
+    "expected_ids": [
+      "mext-japan"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q07",
+    "question_ar": "عايز أدرس ذكاء اصطناعي في الإمارات بمنحة",
+    "expected_ids": [
+      "mbzuai"
+    ],
+    "filters": {
+      "field": "Data"
+    }
+  },
+  {
+    "id": "q08",
+    "question_ar": "منح للدكتوراه في السعودية لطلبة العلوم والهندسة",
+    "expected_ids": [
+      "kaust-fellowship"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q09",
+    "question_ar": "هل أقدر أقدم لإيراسموس موندوس بمعدل 3.0؟",
+    "expected_ids": [
+      "erasmus-mundus"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q10",
+    "question_ar": "منح لأوائل الطلاب في فرنسا (إيفل) شروطها إيه؟",
+    "expected_ids": [
+      "eiffel-france"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q11",
+    "question_ar": "منح الحكومة الصينية للبكالوريوس والطب؟",
+    "expected_ids": [
+      "china-csc"
+    ],
+    "filters": {
+      "level": "BSc"
+    }
+  },
+  {
+    "id": "q12",
+    "question_ar": "عاوز منحة كوريا الجنوبية وادرس باللغة الكورية",
+    "expected_ids": [
+      "korea-gks"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q13",
+    "question_ar": "منح السويد للماجستير في الاستدامة",
+    "expected_ids": [
+      "swedish-institute"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q14",
+    "question_ar": "البعثات الحكومية المصرية للدكتوراه شروطها؟",
+    "expected_ids": [
+      "egypt-missions"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q15",
+    "question_ar": "منح كندا للدكتوراه البحثية فانيير بقيمتها كام؟",
+    "expected_ids": [
+      "vanier-canada"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q16",
+    "question_ar": "منح أستراليا للقيادات والتنمية للماجستير",
+    "expected_ids": [
+      "australia-awards"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q17",
+    "question_ar": "أفضل منح بريطانيا للدكتوراه في كامبريدج",
+    "expected_ids": [
+      "gates-cambridge"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q18",
+    "question_ar": "منح المجر للبكالوريوس والماجستير",
+    "expected_ids": [
+      "stipendium-hungaricum"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q19",
+    "question_ar": "منحة ستانفورد نايت هينيسي لدراسات عليا في أمريكا",
+    "expected_ids": [
+      "knight-hennessy"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q20",
+    "question_ar": "منح جامعة تورونتو للبكالوريوس الكاملة",
+    "expected_ids": [
+      "lester-pearson"
+    ],
+    "filters": {
+      "level": "BSc"
+    }
+  },
+  {
+    "id": "q21",
+    "question_ar": "منح نيوزيلندا للتنمية والمناخ",
+    "expected_ids": [
+      "nz-mfat"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q22",
+    "question_ar": "المنح الإيطالية الحكومية للماجستير والدكتوراه",
+    "expected_ids": [
+      "italy-maeci"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q23",
+    "question_ar": "منحة بولندا باناخ للماجستير في الهندسة والـ IT",
+    "expected_ids": [
+      "poland-nawa"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q24",
+    "question_ar": "ماجستير رقمي أوروبي مزدوج في البيانات والذكاء الاصطناعي",
+    "expected_ids": [
+      "eit-digital"
+    ],
+    "filters": {
+      "field": "Data"
+    }
+  },
+  {
+    "id": "q25",
+    "question_ar": "منحة شفارتسمان للقيادة في الصين",
+    "expected_ids": [
+      "schwarzman"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q26",
+    "question_ar": "أكاديمية ينتشينغ في بكين شروطها إيه؟",
+    "expected_ids": [
+      "yenching"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q27",
+    "question_ar": "المنحة الرومانية الحكومية لجميع المراحل",
+    "expected_ids": [
+      "romania-gov"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q28",
+    "question_ar": "منح إسبانيا MAEC-AECID للبحث والتنمية",
+    "expected_ids": [
+      "spain-aecid"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q29",
+    "question_ar": "ابتعاث السعودية للدراسة في الخارج لطلبة البكالوريوس",
+    "expected_ids": [
+      "saudi-kasp"
+    ],
+    "filters": {
+      "level": "BSc"
+    }
+  },
+  {
+    "id": "q30",
+    "question_ar": "منح جامعة خليفة في الإمارات للهندسة",
+    "expected_ids": [
+      "khalifa-uae"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q31",
+    "question_ar": "منح قطر في جامعة حمد بن خليفة للدراسات العليا",
+    "expected_ids": [
+      "hbku-qatar"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q32",
+    "question_ar": "منح الكومنولث في بريطانيا للتنمية",
+    "expected_ids": [
+      "commonwealth-uk"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q33",
+    "question_ar": "منحة رودز في أكسفورد لقيادات العالم",
+    "expected_ids": [
+      "rhodes-oxford"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q34",
+    "question_ar": "منح فولبرايت أمريكا للبحث العلمي والماجستير",
+    "expected_ids": [
+      "fulbright-us"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q35",
+    "question_ar": "انا معدلّي 2.9 وخريج علوم عايز دكتوراه برا مصر",
+    "expected_ids": [
+      "daad-de",
+      "china-csc",
+      "mext-japan"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q36",
+    "question_ar": "منح ممولة بالكامل للمصريين في أوروبا للماجستير",
+    "expected_ids": [
+      "erasmus-mundus",
+      "eiffel-france",
+      "poland-nawa"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q37",
+    "question_ar": "هل منحة تشفنينغ تتطلب خبرة عمل؟ كام سنة؟",
+    "expected_ids": [
+      "chevening-uk"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q38",
+    "question_ar": "آخر موعد للتقديم لمنحة الحكومة التركية امتى؟",
+    "expected_ids": [
+      "turkiye-burslari"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q39",
+    "question_ar": "منح للطب في الصين وتركيا وكوريا",
+    "expected_ids": [
+      "china-csc",
+      "turkiye-burslari",
+      "korea-gks"
+    ],
+    "filters": {
+      "field": "Medicine"
+    }
+  },
+  {
+    "id": "q40",
+    "question_ar": "منح هندسة في ألمانيا للماجستير بمعدل متوسط",
+    "expected_ids": [
+      "daad-de",
+      "erasmus-mundus"
+    ],
+    "filters": {
+      "level": "MSc"
+    }
+  },
+  {
+    "id": "q41",
+    "question_ar": "عايز أكتب خطاب دافع لمنحة DAAD ساعدهوني",
+    "expected_ids": [
+      "daad-de"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q42",
+    "question_ar": "ازاي أجهز لاختبار IELTS لمنحة فولبرايت؟",
+    "expected_ids": [
+      "fulbright-us"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q43",
+    "question_ar": "منح بكالوريوس كاملة في كندا وأمريكا",
+    "expected_ids": [
+      "lester-pearson",
+      "fulbright-us"
+    ],
+    "filters": {
+      "level": "BSc"
+    }
+  },
+  {
+    "id": "q44",
+    "question_ar": "منح في الخليج: السعودية والإمارات وقطر للبحث",
+    "expected_ids": [
+      "kaust-fellowship",
+      "mbzuai",
+      "hbku-qatar"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q45",
+    "question_ar": "منح قيادة شبابية للنساء في بريطانيا وأمريكا",
+    "expected_ids": [
+      "chevening-uk",
+      "knight-hennessy"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q46",
+    "question_ar": "ما هي المنح التي لا تتطلب IELTS؟",
+    "expected_ids": [
+      "daad-de",
+      "china-csc",
+      "turkiye-burslari"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q47",
+    "question_ar": "نصايح لكتابة خطاب التوصية لمنحة تشفنينغ",
+    "expected_ids": [
+      "chevening-uk"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q48",
+    "question_ar": "منح دكتوراه ممولة بالكامل في آسيا: اليابان والصين وكوريا",
+    "expected_ids": [
+      "mext-japan",
+      "china-csc",
+      "korea-gks"
+    ],
+    "filters": {
+      "level": "PhD"
+    }
+  },
+  {
+    "id": "q49",
+    "question_ar": "قارن بين إيراسموس موندوس وتشفنينغ من حيث التمويل",
+    "expected_ids": [
+      "erasmus-mundus",
+      "chevening-uk"
+    ],
+    "filters": {}
+  },
+  {
+    "id": "q50",
+    "question_ar": "منحة لدراسة السياسات العامة في الصين أو إيطاليا",
+    "expected_ids": [
+      "schwarzman",
+      "yenching",
+      "italy-maeci"
+    ],
+    "filters": {
+      "field": "Public Policy"
+    }
+  }
+]
