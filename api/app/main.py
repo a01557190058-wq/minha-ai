@@ -21,7 +21,9 @@ from .rag import FALLBACK_AR, FALLBACK_EN, answer, deadlines, draft, eligibility
 from .store import STORE
 
 app = FastAPI(title=f"{BRAND_NAME_EN} API", version="1.0.0")
-app.add_middleware(CORSMiddleware, allow_origins=CORS_ORIGINS, allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=CORS_ORIGINS,
+                   allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+                   allow_methods=["*"], allow_headers=["*"])
 db.init()
 
 # --- tiny in-memory rate limiter (30 chat calls / minute / IP) -------------
